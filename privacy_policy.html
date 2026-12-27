@@ -44,22 +44,28 @@ footer a { margin-inline-end: 16px; }
   <a class="brand" href="index.html" data-page="index.html">sabah</a>
     <article lang="en" dir="ltr">
     <h1>Privacy Policy</h1>
-  <p class="updated">Effective 15 December 2026</p>
+  <p class="updated">Effective 27 December 2026</p>
 
-  <p>This policy is for Sabah on Android. Sabah shows prayer times, the Qibla direction and daily Quran verses, and helps you keep track of your prayers. It's built to know as little about you as possible. Sabah has no server and no account. What you tell the app stays on your phone, apart from the few things described below that Google needs.</p>
+  <p>This policy is for Sabah on Android. Sabah shows prayer times, the Qibla direction and daily Quran verses, and helps you keep track of your prayers. It's built to know as little about you as possible. Sabah has no account, and what you tell the app is never stored on a server of ours. It stays on your phone, apart from the few things described below.</p>
 
   <h2>What stays on your phone</h2>
   <ul>
     <li><strong>Your name.</strong> Used only to greet you in the app and in reminders. It's stored on your phone and never sent anywhere.</li>
-    <li><strong>Your city and prayer settings.</strong> Your city, calculation method, reminder times and similar choices are stored on your phone and shared with Sabah's widgets on the same phone. Prayer times are calculated on your phone, or taken from the Diyanet timetables that come with the app.</li>
+    <li><strong>Your city and prayer settings.</strong> Your city, calculation method, reminder times and similar choices are stored on your phone and shared with Sabah's widgets on the same phone. Prayer times are calculated on your phone, or taken from the Diyanet timetables that come with the app and are updated over the internet.</li>
     <li><strong>The prayers you mark.</strong> The prayers you mark as prayed, and the kaza you mark as made up, are stored only on your phone. They're used for your streak, the prayer calendar and the widgets.</li>
     <li><strong>Your answers to the verse questions.</strong> The answers you give when setting up daily verses are not saved or sent anywhere. Only the verse themes they lead to, how many verses you get each day and when they start are saved on your phone.</li>
-    <li><strong>Reminders.</strong> Prayer and verse reminders are scheduled on your phone as local notifications. No push server is involved.</li>
+    <li><strong>Reminders.</strong> Prayer and verse reminders are scheduled on your phone as local notifications. Only announcements use a push service, as described below.</li>
   </ul>
 
   <h2>Location</h2>
   <p>If you choose "Find my location", Sabah asks Android for your approximate location to find your city. On most phones Android's location comes from Google Play services, under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>, and Google may ask you to turn on its Location Accuracy setting. Sabah matches the location to a list of cities built into the app. Only if that fails does it ask your phone's geocoder (usually Google's) for the place's name. City search also uses the built-in list first, and sends your search text to the geocoder only when the list has no match. Sabah keeps only the city and its coordinates, on your phone. The compass for the Qibla works on the device.</p>
   <p>If "Detect city changes automatically" is on and you've allowed location, Sabah checks your approximate location when you open it, and asks you before changing your city. It never changes it on its own. You can turn this off in Settings.</p>
+
+  <h2>Announcements</h2>
+  <p>From time to time we may send an announcement about Sabah. These are delivered by Firebase Cloud Messaging, a Google service. For this, Firebase gives the app on your phone a random identifier (an installation ID and a messaging token), and receives it together with the app's language, so the announcement comes in the right one, and technical details such as the app version. We send announcements to everyone, or to everyone using a language, and never see who you are. Your name, city, location and prayers are not sent. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
+
+  <h2>Updating prayer times</h2>
+  <p>About once a week, Sabah checks for newer Diyanet timetables and downloads them from our file address hosted by Cloudflare. The same files go to everyone, so the request doesn't say which city you use. It carries the app version and what any internet connection shows, such as your IP address, which Cloudflare handles under <a href="https://www.cloudflare.com/privacypolicy/">its own policy</a>.</p>
 
   <h2>Checking the clock</h2>
   <p>So that prayer times stay right even when your phone's clock is wrong, Sabah reads the current time from Google's connection check servers (connectivitycheck.gstatic.com or www.google.com) when you're online. The request carries nothing about you beyond what any internet connection shows, such as your IP address.</p>
@@ -68,7 +74,7 @@ footer a { margin-inline-end: 16px; }
   <p>Sabah Premium is sold through Google Play, as a yearly subscription that renews automatically or as a one-time lifetime purchase. Google handles the payment. Sabah never sees your payment details, name or Google Account. To check whether you have Premium, the app asks Google Play on your phone. Sabah keeps no record of your purchases anywhere else, and uses no other company to sell or manage subscriptions.</p>
 
   <h2>Sharing, ratings and links</h2>
-  <p>When you share a verse, Sabah creates an image on your phone and opens Android's share sheet. What happens next depends on the app you choose. "Rate on Google Play" opens Sabah's page in the Play Store. Links to a verse's commentary open Diyanet's Quran portal or quran.com in your browser, under those websites' own policies.</p>
+  <p>When you share a verse, Sabah creates an image on your phone and opens Android's share sheet. What happens next depends on the app you choose. "Rate on Google Play" opens Sabah's page in the Play Store. Links to a verse's commentary open Diyanet's Quran portal, quran.com or the Quran site of Indonesia's Ministry of Religious Affairs in your browser, under those websites' own policies.</p>
 
   <h2>Backups</h2>
   <p>If backup to your Google Account is on in Android's settings, Android may include Sabah's settings and the prayers you marked in it, so they come back on a new phone. Google stores these backups under its own policies. You can switch backup off in Android's settings.</p>
@@ -86,14 +92,14 @@ footer a { margin-inline-end: 16px; }
   <h2>How long data is kept</h2>
   <ul>
     <li><strong>On your phone:</strong> your name, city, settings, prayer marks and verse choices stay until you change them in the app, clear its storage or delete Sabah. Scheduled reminders are replaced whenever your settings change and are removed when you delete the app.</li>
-    <li><strong>With Google:</strong> location, place lookups, backups and Google Play purchases are kept under Google's own policies.</li>
+    <li><strong>With Google:</strong> location, place lookups, the identifier for announcements, backups and Google Play purchases are kept under Google's own policies.</li>
     <li><strong>Emails:</strong> kept until your question is answered, and deleted when you ask.</li>
   </ul>
 
   <h2>Deleting your data and withdrawing consent</h2>
   <ul>
     <li><strong>Location:</strong> switch off location access for Sabah in Android's settings and choose your city by hand instead. Sabah then never uses your location again.</li>
-    <li><strong>Notifications:</strong> switch off reminders in Sabah or in Android's settings.</li>
+    <li><strong>Notifications:</strong> switch off reminders in Sabah, or all notifications, including announcements, in Android's settings.</li>
     <li><strong>Everything on your phone:</strong> clear Sabah's storage in Android's settings, or delete Sabah. This removes everything it stored on your phone, including the data its widgets use.</li>
     <li><strong>Purchases:</strong> manage or cancel your subscription at any time in the Play Store, under Payments and subscriptions.</li>
     <li><strong>Emails:</strong> ask us at the address below to delete our correspondence.</li>
@@ -114,22 +120,28 @@ footer a { margin-inline-end: 16px; }
   </article>
   <article lang="tr" dir="ltr" hidden>
     <h1>Gizlilik Politikası</h1>
-<p class="updated">Yürürlük tarihi: 15 Aralık 2026</p>
+<p class="updated">Yürürlük tarihi: 27 Aralık 2026</p>
 
-<p>Bu politika Android için Sabah uygulamasına aittir. Sabah; namaz vakitlerini, kıble yönünü ve günlük Kur'an ayetlerini gösterir ve namazlarınızı takip etmenize yardımcı olur. Sizin hakkınızda mümkün olduğunca az şey bilecek şekilde tasarlanmıştır. Sabah'ın sunucusu yoktur ve hesap gerektirmez. Uygulamaya verdiğiniz bilgiler, Google'ın ihtiyaç duyduğu ve aşağıda açıklanan birkaç bilgi dışında telefonunuzda kalır.</p>
+<p>Bu politika Android için Sabah uygulamasına aittir. Sabah; namaz vakitlerini, kıble yönünü ve günlük Kur'an ayetlerini gösterir ve namazlarınızı takip etmenize yardımcı olur. Sizin hakkınızda mümkün olduğunca az şey bilecek şekilde tasarlanmıştır. Sabah hesap gerektirmez ve uygulamaya verdiğiniz bilgiler bize ait bir sunucuda saklanmaz. Bu bilgiler, aşağıda açıklanan birkaç durum dışında telefonunuzda kalır.</p>
 
 <h2>Telefonunuzda kalanlar</h2>
 <ul>
   <li><strong>Adınız.</strong> Yalnızca uygulamada ve hatırlatmalarda size hitap etmek için kullanılır. Telefonunuzda saklanır ve hiçbir yere gönderilmez.</li>
-  <li><strong>Şehriniz ve namaz ayarlarınız.</strong> Şehriniz, hesaplama yöntemi, hatırlatma saatleri ve benzeri tercihleriniz telefonunuzda saklanır ve aynı telefondaki Sabah widget'larıyla paylaşılır. Namaz vakitleri telefonunuzda hesaplanır ya da uygulamayla birlikte gelen Diyanet vakit cetvellerinden alınır.</li>
+  <li><strong>Şehriniz ve namaz ayarlarınız.</strong> Şehriniz, hesaplama yöntemi, hatırlatma saatleri ve benzeri tercihleriniz telefonunuzda saklanır ve aynı telefondaki Sabah widget'larıyla paylaşılır. Namaz vakitleri telefonunuzda hesaplanır ya da uygulamayla birlikte gelen ve internet üzerinden güncellenen Diyanet vakit cetvellerinden alınır.</li>
   <li><strong>İşaretlediğiniz namazlar.</strong> Kıldım diye işaretlediğiniz namazlar ve kazasını kıldım diye işaretlediğiniz vakitler yalnızca telefonunuzda saklanır. Serinizi, namaz takvimini ve widget'ları göstermek için kullanılır.</li>
   <li><strong>Ayet sorularına verdiğiniz cevaplar.</strong> Günlük ayetleri ayarlarken verdiğiniz cevaplar kaydedilmez ve hiçbir yere gönderilmez. Yalnızca bu cevaplardan çıkan ayet konuları, günde kaç ayet alacağınız ve ayetlerin başlama saati telefonunuzda saklanır.</li>
-  <li><strong>Hatırlatmalar.</strong> Namaz ve ayet hatırlatmaları telefonunuzda yerel bildirim olarak planlanır. Herhangi bir bildirim sunucusu kullanılmaz.</li>
+  <li><strong>Hatırlatmalar.</strong> Namaz ve ayet hatırlatmaları telefonunuzda yerel bildirim olarak planlanır. Yalnızca duyurular, aşağıda açıklandığı gibi bir bildirim hizmeti kullanır.</li>
 </ul>
 
 <h2>Konum</h2>
 <p>"Konumumdan bul" seçeneğini seçerseniz Sabah, şehrinizi bulmak için Android'den yaklaşık konumunuzu ister. Çoğu telefonda Android'in konumu Google Play hizmetlerinden gelir ve <a href="https://policies.google.com/privacy?hl=tr">Google'ın Gizlilik Politikası</a>'na tabidir; Google sizden Konum Doğruluğu ayarını açmanızı isteyebilir. Sabah konumu uygulamanın içindeki şehir listesiyle eşleştirir. Yalnızca bu mümkün olmazsa yerin adını telefonunuzun adres hizmetine (genellikle Google'ınkine) sorar. Şehir araması da önce uygulamanın içindeki listeyi kullanır ve arama metninizi adres hizmetine yalnızca listede sonuç yoksa gönderir. Sabah yalnızca şehri ve koordinatlarını telefonunuzda saklar. Kıble pusulası cihaz üzerinde çalışır.</p>
 <p>"Şehir değişikliğini otomatik algıla" açıksa ve konum izni verdiyseniz Sabah, uygulamayı açtığınızda yaklaşık konumunuza bakar ve şehrinizi değiştirmeden önce size sorar. Şehrinizi hiçbir zaman kendiliğinden değiştirmez. Bunu Ayarlar'dan kapatabilirsiniz.</p>
+
+<h2>Duyurular</h2>
+<p>Zaman zaman Sabah ile ilgili bir duyuru gönderebiliriz. Duyurular, bir Google hizmeti olan Firebase Cloud Messaging ile iletilir. Bunun için Firebase, telefonunuzdaki uygulamaya rastgele bir kimlik (kurulum kimliği ve bildirim anahtarı) verir; bu kimliği, duyuru doğru dilde gelsin diye uygulamanın diliyle ve uygulama sürümü gibi teknik bilgilerle birlikte alır. Duyuruları herkese ya da bir dili kullanan herkese göndeririz ve kim olduğunuzu hiçbir zaman görmeyiz. Adınız, şehriniz, konumunuz ve namazlarınız gönderilmez. Bkz. <a href="https://firebase.google.com/support/privacy?hl=tr">Firebase'de gizlilik ve güvenlik</a>.</p>
+
+<h2>Vakitlerin güncellenmesi</h2>
+<p>Sabah yaklaşık haftada bir, daha yeni Diyanet vakit cetveli olup olmadığına bakar ve varsa bunları Cloudflare'de barındırılan dosya adresimizden indirir. Herkese aynı dosyalar gider; istek hangi şehri kullandığınızı belirtmez. Yalnızca uygulama sürümünü ve her internet bağlantısının gösterdiği IP adresi gibi bilgileri taşır; Cloudflare bunları <a href="https://www.cloudflare.com/privacypolicy/">kendi politikasına</a> göre işler.</p>
 
 <h2>Saatin kontrolü</h2>
 <p>Telefonunuzun saati yanlış olsa bile namaz vakitleri doğru kalsın diye Sabah, internete bağlıyken güncel saati Google'ın bağlantı kontrol sunucularından (connectivitycheck.gstatic.com veya www.google.com) okur. Bu istek, her internet bağlantısının gösterdiği IP adresi gibi bilgiler dışında sizinle ilgili hiçbir şey taşımaz.</p>
@@ -138,7 +150,7 @@ footer a { margin-inline-end: 16px; }
 <p>Sabah Premium, Google Play üzerinden otomatik olarak yenilenen yıllık bir abonelik veya tek seferlik ömür boyu satın alım olarak satılır. Ödemeyi Google yürütür. Sabah ödeme bilgilerinizi, adınızı veya Google Hesabınızı hiçbir zaman görmez. Premium'unuz olup olmadığını öğrenmek için uygulama telefonunuzdaki Google Play'e sorar. Sabah satın alımlarınızın başka hiçbir yerde kaydını tutmaz ve abonelik satmak ya da yönetmek için başka bir şirket kullanmaz.</p>
 
 <h2>Paylaşım, puanlama ve bağlantılar</h2>
-<p>Bir ayeti paylaştığınızda Sabah, telefonunuzda bir görsel oluşturur ve Android paylaşım ekranını açar. Sonrası seçtiğiniz uygulamaya bağlıdır. "Google Play'de puan ver", Play Store'da Sabah'ın sayfasını açar. Bir ayetin tefsirine giden bağlantılar Diyanet'in Kur'an portalını veya quran.com'u tarayıcınızda açar; bu siteler kendi politikalarına tabidir.</p>
+<p>Bir ayeti paylaştığınızda Sabah, telefonunuzda bir görsel oluşturur ve Android paylaşım ekranını açar. Sonrası seçtiğiniz uygulamaya bağlıdır. "Google Play'de puan ver", Play Store'da Sabah'ın sayfasını açar. Bir ayetin tefsirine giden bağlantılar Diyanet'in Kur'an portalını, quran.com'u veya Endonezya Din İşleri Bakanlığı'nın Kur'an sitesini tarayıcınızda açar; bu siteler kendi politikalarına tabidir.</p>
 
 <h2>Yedekler</h2>
 <p>Android ayarlarında Google Hesabınıza yedekleme açıksa Android, yeni bir telefonda geri gelsinler diye Sabah'ın ayarlarını ve işaretlediğiniz namazları yedeğe ekleyebilir. Google bu yedekleri kendi politikalarına göre saklar. Yedeklemeyi Android ayarlarından kapatabilirsiniz.</p>
@@ -156,14 +168,14 @@ footer a { margin-inline-end: 16px; }
 <h2>Verilerin saklanma süresi</h2>
 <ul>
   <li><strong>Telefonunuzda:</strong> adınız, şehriniz, ayarlarınız, namaz işaretleriniz ve ayet tercihleriniz, siz bunları uygulamada değiştirene, uygulamanın depolama alanını temizleyene ya da Sabah'ı silene kadar saklanır. Planlanmış hatırlatmalar ayarlarınız her değiştiğinde yenilenir ve uygulamayı sildiğinizde kaldırılır.</li>
-  <li><strong>Google'da:</strong> konum, yer sorguları, yedekler ve Google Play satın alımları Google'ın kendi politikalarına göre saklanır.</li>
+  <li><strong>Google'da:</strong> konum, yer sorguları, duyurular için kullanılan kimlik, yedekler ve Google Play satın alımları Google'ın kendi politikalarına göre saklanır.</li>
   <li><strong>E-postalar:</strong> sorunuz cevaplanana kadar saklanır ve istediğinizde silinir.</li>
 </ul>
 
 <h2>Verilerinizi silme ve onayınızı geri çekme</h2>
 <ul>
   <li><strong>Konum:</strong> Android ayarlarından Sabah'ın konum erişimini kapatın ve şehrinizi elle seçin. Sabah bundan sonra konumunuzu bir daha kullanmaz.</li>
-  <li><strong>Bildirimler:</strong> hatırlatmaları Sabah'tan veya Android ayarlarından kapatın.</li>
+  <li><strong>Bildirimler:</strong> hatırlatmaları Sabah'tan, duyurular dahil tüm bildirimleri ise Android ayarlarından kapatabilirsiniz.</li>
   <li><strong>Telefonunuzdaki her şey:</strong> Android ayarlarından Sabah'ın depolama alanını temizleyin ya da Sabah'ı silin. Bu, widget'ların kullandığı veriler dahil olmak üzere uygulamanın telefonunuzda sakladığı her şeyi kaldırır.</li>
   <li><strong>Satın alımlar:</strong> aboneliğinizi istediğiniz zaman Play Store'da Ödemeler ve abonelikler bölümünden yönetebilir veya iptal edebilirsiniz.</li>
   <li><strong>E-postalar:</strong> yazışmalarımızın silinmesini aşağıdaki adresten isteyin.</li>
@@ -186,22 +198,28 @@ footer a { margin-inline-end: 16px; }
   </article>
   <article lang="ar" dir="rtl" hidden>
     <h1>سياسة الخصوصية</h1>
-<p class="updated">تاريخ السريان: 15 ديسمبر 2026</p>
+<p class="updated">تاريخ السريان: 27 ديسمبر 2026</p>
 
-<p>تخص هذه السياسة تطبيق Sabah على Android. يعرض Sabah مواقيت الصلاة واتجاه القبلة وآيات يومية من القرآن الكريم، ويساعدك على متابعة صلواتك، وقد صُمّم ليعرف عنك أقل قدر ممكن. ليس لتطبيق Sabah خادم، ولا يتطلب إنشاء حساب. ما تُدخله في التطبيق يبقى على هاتفك، باستثناء القليل الموضَّح أدناه مما تحتاجه Google.</p>
+<p>تخص هذه السياسة تطبيق Sabah على Android. يعرض Sabah مواقيت الصلاة واتجاه القبلة وآيات يومية من القرآن الكريم، ويساعدك على متابعة صلواتك، وقد صُمّم ليعرف عنك أقل قدر ممكن. لا يتطلب Sabah إنشاء حساب، ولا يُخزَّن ما تُدخله في التطبيق على أي خادم تابع لنا، بل يبقى على هاتفك، باستثناء القليل الموضَّح أدناه.</p>
 
 <h2>ما يبقى على هاتفك</h2>
 <ul>
   <li><strong>اسمك.</strong> يُستخدم فقط لمخاطبتك في التطبيق وفي التذكيرات، ويُحفظ على هاتفك ولا يُرسَل إلى أي مكان.</li>
-  <li><strong>مدينتك وإعدادات الصلاة.</strong> تُحفظ مدينتك وطريقة الحساب وأوقات التذكير وما شابهها من خيارات على هاتفك، وتُشارَك مع أدوات Sabah على الهاتف نفسه. وتُحسب مواقيت الصلاة على هاتفك، أو تؤخذ من جداول ديانت المرفقة بالتطبيق.</li>
+  <li><strong>مدينتك وإعدادات الصلاة.</strong> تُحفظ مدينتك وطريقة الحساب وأوقات التذكير وما شابهها من خيارات على هاتفك، وتُشارَك مع أدوات Sabah على الهاتف نفسه. وتُحسب مواقيت الصلاة على هاتفك، أو تؤخذ من جداول ديانت المرفقة بالتطبيق والتي تُحدَّث عبر الإنترنت.</li>
   <li><strong>الصلوات التي تعلّمها.</strong> تُحفظ الصلوات التي تعلّمها على أنك صلّيتها، والقضاء الذي تعلّم أنك قضيته، على هاتفك فقط، وتُستخدم لسلسلتك وتقويم الصلاة والأدوات.</li>
   <li><strong>إجاباتك عن أسئلة الآيات.</strong> لا تُحفظ الإجابات التي تقدّمها عند إعداد الآيات اليومية، ولا تُرسَل إلى أي مكان. ولا يُحفظ على هاتفك إلا ما تؤدي إليه من موضوعات الآيات، وعدد الآيات التي تصلك يوميًا، ووقت بدئها.</li>
-  <li><strong>التذكيرات.</strong> تُجدوَل تذكيرات الصلاة والآيات على هاتفك بوصفها إشعارات محلية، دون الاستعانة بأي خادم للإشعارات.</li>
+  <li><strong>التذكيرات.</strong> تُجدوَل تذكيرات الصلاة والآيات على هاتفك بوصفها إشعارات محلية. وإشعارات أخبار التطبيق وحدها تستخدم خدمة إشعارات خارجية، كما هو موضَّح أدناه.</li>
 </ul>
 
 <h2>الموقع</h2>
 <p>إذا اخترت «تحديد موقعي»، يطلب Sabah من Android موقعك التقريبي لتحديد مدينتك. وفي معظم الهواتف يأتي موقع Android من خدمات Google Play، وفقًا <a href="https://policies.google.com/privacy?hl=ar">لسياسة الخصوصية لدى Google</a>، وقد تطلب منك Google تفعيل إعداد «دقة الموقع». يطابق Sabah الموقع مع قائمة مدن مضمّنة في التطبيق، ولا يسأل خدمة العناوين في هاتفك (وهي عادةً خدمة Google) عن اسم المكان إلا إذا تعذّر ذلك. ويستخدم البحث عن المدن القائمة المضمّنة أولًا، ولا يُرسل نص البحث إلى خدمة العناوين إلا إذا لم تجد القائمة نتيجة. لا يحتفظ Sabah إلا بالمدينة وإحداثياتها على هاتفك. وتعمل بوصلة القبلة على الجهاز نفسه.</p>
 <p>إذا كان خيار «اكتشاف تغيّر المدينة تلقائيًا» مفعّلًا وسمحت بالوصول إلى الموقع، يتحقق Sabah من موقعك التقريبي عند فتحه، ويسألك قبل تغيير مدينتك، ولا يغيّرها من تلقاء نفسه أبدًا. ويمكنك إيقاف ذلك من الإعدادات.</p>
+
+<h2>إشعارات أخبار التطبيق</h2>
+<p>قد نرسل من حين إلى آخر إشعارًا بأخبار Sabah. تصل هذه الإشعارات عبر Firebase Cloud Messaging، وهي خدمة من Google. ولهذا الغرض تمنح Firebase التطبيق على هاتفك معرّفًا عشوائيًا (معرّف التثبيت ورمز الإشعارات)، وتتلقاه مع لغة التطبيق، ليصلك الإشعار باللغة المناسبة، ومع معلومات تقنية مثل إصدار التطبيق. نرسل هذه الإشعارات إلى الجميع أو إلى كل من يستخدم لغة معيّنة، ولا نعرف أبدًا من أنت. ولا يُرسَل اسمك ولا مدينتك ولا موقعك ولا صلواتك. راجع <a href="https://firebase.google.com/support/privacy?hl=ar">الخصوصية والأمان في Firebase</a>.</p>
+
+<h2>تحديث مواقيت الصلاة</h2>
+<p>يتحقق Sabah مرة في الأسبوع تقريبًا من وجود جداول أحدث من ديانت، وينزّلها من عنوان ملفاتنا المستضاف لدى Cloudflare. الملفات نفسها تُرسَل إلى الجميع، فلا يذكر الطلب المدينة التي تستخدمها. ولا يحمل سوى إصدار التطبيق وما يظهره أي اتصال بالإنترنت، مثل عنوان IP، وتعالجه Cloudflare وفق <a href="https://www.cloudflare.com/privacypolicy/">سياستها الخاصة</a>.</p>
 
 <h2>ضبط الساعة</h2>
 <p>لكي تبقى مواقيت الصلاة صحيحة حتى لو كانت ساعة هاتفك غير مضبوطة، يقرأ Sabah الوقت الحالي من خوادم فحص الاتصال لدى Google (connectivitycheck.gstatic.com أو www.google.com) عند اتصالك بالإنترنت. ولا يحمل هذا الطلب عنك شيئًا سوى ما يظهره أي اتصال بالإنترنت، مثل عنوان IP.</p>
@@ -210,7 +228,7 @@ footer a { margin-inline-end: 16px; }
 <p>يُباع Sabah Premium عبر Google Play، إما اشتراكًا سنويًا يتجدد تلقائيًا أو شراءً مدى الحياة يُدفع مرة واحدة. تتولى Google عملية الدفع، ولا يطّلع Sabah أبدًا على بيانات الدفع أو اسمك أو حساب Google الخاص بك. وللتحقق من امتلاكك Premium، يسأل التطبيق Google Play على هاتفك. لا يحتفظ Sabah بأي سجل لمشترياتك في مكان آخر، ولا يستعين بأي شركة أخرى لبيع الاشتراكات أو إدارتها.</p>
 
 <h2>المشاركة والتقييم والروابط</h2>
-<p>عند مشاركة آية، ينشئ Sabah صورة على هاتفك ويفتح نافذة المشاركة في Android، وما يحدث بعد ذلك يعتمد على التطبيق الذي تختاره. ويفتح «قيّم على Google Play» صفحة Sabah في متجر Play. أما روابط تفسير الآيات فتفتح بوابة القرآن لدى ديانت أو موقع quran.com في متصفحك، وفقًا لسياسات هذه المواقع.</p>
+<p>عند مشاركة آية، ينشئ Sabah صورة على هاتفك ويفتح نافذة المشاركة في Android، وما يحدث بعد ذلك يعتمد على التطبيق الذي تختاره. ويفتح «قيّم على Google Play» صفحة Sabah في متجر Play. أما روابط تفسير الآيات فتفتح بوابة القرآن لدى ديانت أو موقع quran.com أو موقع القرآن التابع لوزارة الشؤون الدينية الإندونيسية في متصفحك، وفقًا لسياسات هذه المواقع.</p>
 
 <h2>النسخ الاحتياطي</h2>
 <p>إذا كان النسخ الاحتياطي إلى حساب Google مفعّلًا في إعدادات Android، فقد يضمّن Android إعدادات Sabah والصلوات التي علّمتها في النسخة الاحتياطية، لتعود على هاتف جديد. وتحفظ Google هذه النسخ وفق سياساتها الخاصة. ويمكنك إيقاف النسخ الاحتياطي من إعدادات Android.</p>
@@ -228,14 +246,14 @@ footer a { margin-inline-end: 16px; }
 <h2>مدة الاحتفاظ بالبيانات</h2>
 <ul>
   <li><strong>على هاتفك:</strong> يبقى اسمك ومدينتك وإعداداتك وعلامات صلواتك واختياراتك للآيات حتى تغيّرها في التطبيق أو تمسح بيانات تخزينه أو تحذف Sabah. وتُستبدل التذكيرات المجدولة كلما تغيّرت إعداداتك، وتُزال عند حذف التطبيق.</li>
-  <li><strong>لدى Google:</strong> تُحفظ بيانات الموقع والبحث عن الأماكن والنسخ الاحتياطية ومشتريات Google Play وفق سياسات Google الخاصة.</li>
+  <li><strong>لدى Google:</strong> تُحفظ بيانات الموقع والبحث عن الأماكن ومعرّف إشعارات أخبار التطبيق والنسخ الاحتياطية ومشتريات Google Play وفق سياسات Google الخاصة.</li>
   <li><strong>الرسائل:</strong> تُحفظ حتى نجيب عن سؤالك، وتُحذف متى طلبت ذلك.</li>
 </ul>
 
 <h2>حذف بياناتك وسحب موافقتك</h2>
 <ul>
   <li><strong>الموقع:</strong> أوقف وصول Sabah إلى الموقع من إعدادات Android واختر مدينتك يدويًا، وعندها لن يستخدم Sabah موقعك مرة أخرى.</li>
-  <li><strong>الإشعارات:</strong> أوقف التذكيرات من داخل Sabah أو من إعدادات Android.</li>
+  <li><strong>الإشعارات:</strong> أوقف التذكيرات من داخل Sabah، أو جميع الإشعارات، بما فيها أخبار التطبيق، من إعدادات Android.</li>
   <li><strong>كل ما على هاتفك:</strong> امسح بيانات تخزين Sabah من إعدادات Android، أو احذف Sabah، فيؤدي ذلك إلى إزالة كل ما خزّنه على هاتفك، بما في ذلك البيانات التي تستخدمها أدواته.</li>
   <li><strong>المشتريات:</strong> يمكنك إدارة اشتراكك أو إلغاؤه في أي وقت من متجر Play، ضمن «الدفعات والاشتراكات».</li>
   <li><strong>الرسائل:</strong> اطلب منا حذف مراسلاتنا على العنوان أدناه.</li>
