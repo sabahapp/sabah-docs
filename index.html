@@ -16,7 +16,7 @@ body {
   font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   -webkit-text-size-adjust: 100%;
 }
-[dir="rtl"] body { font-family: -apple-system, "Geeza Pro", "Noto Naskh Arabic", Tahoma, sans-serif; line-height: 1.85; }
+article[dir="rtl"] { font-family: -apple-system, "Geeza Pro", "Noto Naskh Arabic", Tahoma, sans-serif; line-height: 1.85; }
 main { max-width: 720px; margin: 0 auto; }
 .brand { font-family: Georgia, "Times New Roman", serif; letter-spacing: 0.08em; color: var(--accent); font-size: 20px; text-decoration: none; }
 h1 { font-size: 32px; line-height: 1.25; margin: 24px 0 4px; }
@@ -29,7 +29,7 @@ ul { padding-inline-start: 22px; }
 li { margin-bottom: 6px; }
 footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
 footer a { margin-inline-end: 16px; }
-.langs { float: inline-end; display: flex; gap: 4px; margin-top: 2px; }
+.langs { float: inline-end; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px; margin-top: 2px; }
 .langs button {
   font: inherit; font-size: 14px; color: var(--muted); background: none; cursor: pointer;
   border: 1px solid var(--rule); border-radius: 999px; padding: 2px 12px;
@@ -40,7 +40,7 @@ footer a { margin-inline-end: 16px; }
 </head>
 <body>
 <main>
-  <nav class="langs" aria-label="Language" hidden><button type="button" data-lang="en" lang="en">English</button><button type="button" data-lang="tr" lang="tr">Türkçe</button><button type="button" data-lang="ar" lang="ar">العربية</button></nav>
+  <nav class="langs" aria-label="Language" hidden><button type="button" data-lang="en" lang="en">English</button><button type="button" data-lang="tr" lang="tr">Türkçe</button><button type="button" data-lang="ar" lang="ar">العربية</button><button type="button" data-lang="bs" lang="bs">Bosanski</button><button type="button" data-lang="id" lang="id">Indonesia</button></nav>
   <a class="brand" href="index.html" data-page="index.html">sabah</a>
     <article lang="en" dir="ltr">
     <h1>Prayer times, Qibla and daily verses</h1>
@@ -69,11 +69,29 @@ footer a { margin-inline-end: 16px; }
   </ul>
   <p>التواصل: <a href="mailto:sabah.app.info@gmail.com">sabah.app.info@gmail.com</a></p>
   </article>
+  <article lang="bs" dir="ltr" hidden>
+    <h1>Vaktovi, Kibla i dnevni ajeti</h1>
+  <p class="updated">Pravni dokumenti za Android aplikaciju Sabah</p>
+  <ul>
+    <li><a href="terms_of_use.html" data-page="terms_of_use.html">Uslovi korištenja</a></li>
+    <li><a href="privacy_policy.html" data-page="privacy_policy.html">Politika privatnosti</a></li>
+  </ul>
+  <p>Kontakt: <a href="mailto:sabah.app.info@gmail.com">sabah.app.info@gmail.com</a></p>
+  </article>
+  <article lang="id" dir="ltr" hidden>
+    <h1>Jadwal salat, Kiblat, dan ayat harian</h1>
+  <p class="updated">Dokumen hukum untuk aplikasi Android Sabah</p>
+  <ul>
+    <li><a href="terms_of_use.html" data-page="terms_of_use.html">Ketentuan Penggunaan</a></li>
+    <li><a href="privacy_policy.html" data-page="privacy_policy.html">Kebijakan Privasi</a></li>
+  </ul>
+  <p>Kontak: <a href="mailto:sabah.app.info@gmail.com">sabah.app.info@gmail.com</a></p>
+  </article>
 </main>
-<script type="application/json" id="titles">{"en": "Sabah for Android", "tr": "Android için Sabah", "ar": "Sabah لنظام Android"}</script>
+<script type="application/json" id="titles">{"en": "Sabah for Android", "tr": "Android için Sabah", "ar": "Sabah لنظام Android", "bs": "Sabah za Android", "id": "Sabah untuk Android"}</script>
 <script>
 (function () {
-  var supported = ["en", "tr", "ar"];
+  var supported = ["en", "tr", "ar", "bs", "id"];
   var arts = document.querySelectorAll("article[lang]");
   var buttons = document.querySelectorAll(".langs button");
   var titles = JSON.parse(document.getElementById("titles").textContent);
@@ -95,6 +113,7 @@ footer a { margin-inline-end: 16px; }
     var langs = navigator.languages || [navigator.language || ""];
     for (var i = 0; i < langs.length; i++) {
       var l = (langs[i] || "").slice(0, 2).toLowerCase();
+      if (l === "in") l = "id";  // Indonesian on older phones
       if (supported.indexOf(l) >= 0) return l;
     }
     return "en";

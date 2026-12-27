@@ -16,7 +16,7 @@ body {
   font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   -webkit-text-size-adjust: 100%;
 }
-[dir="rtl"] body { font-family: -apple-system, "Geeza Pro", "Noto Naskh Arabic", Tahoma, sans-serif; line-height: 1.85; }
+article[dir="rtl"] { font-family: -apple-system, "Geeza Pro", "Noto Naskh Arabic", Tahoma, sans-serif; line-height: 1.85; }
 main { max-width: 720px; margin: 0 auto; }
 .brand { font-family: Georgia, "Times New Roman", serif; letter-spacing: 0.08em; color: var(--accent); font-size: 20px; text-decoration: none; }
 h1 { font-size: 32px; line-height: 1.25; margin: 24px 0 4px; }
@@ -29,7 +29,7 @@ ul { padding-inline-start: 22px; }
 li { margin-bottom: 6px; }
 footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
 footer a { margin-inline-end: 16px; }
-.langs { float: inline-end; display: flex; gap: 4px; margin-top: 2px; }
+.langs { float: inline-end; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px; margin-top: 2px; }
 .langs button {
   font: inherit; font-size: 14px; color: var(--muted); background: none; cursor: pointer;
   border: 1px solid var(--rule); border-radius: 999px; padding: 2px 12px;
@@ -40,7 +40,7 @@ footer a { margin-inline-end: 16px; }
 </head>
 <body>
 <main>
-  <nav class="langs" aria-label="Language" hidden><button type="button" data-lang="en" lang="en">English</button><button type="button" data-lang="tr" lang="tr">Türkçe</button><button type="button" data-lang="ar" lang="ar">العربية</button></nav>
+  <nav class="langs" aria-label="Language" hidden><button type="button" data-lang="en" lang="en">English</button><button type="button" data-lang="tr" lang="tr">Türkçe</button><button type="button" data-lang="ar" lang="ar">العربية</button><button type="button" data-lang="bs" lang="bs">Bosanski</button><button type="button" data-lang="id" lang="id">Indonesia</button></nav>
   <a class="brand" href="index.html" data-page="index.html">sabah</a>
     <article lang="en" dir="ltr">
     <h1>Terms of Use</h1>
@@ -120,7 +120,7 @@ footer a { margin-inline-end: 16px; }
 </ul>
 
 <h2>Sabah'ın kullanımı</h2>
-<p>Sabah'ı kişisel ve ticari olmayan amaçlarla kullanabilirsiniz. Lütfen uygulamayı kopyalamayın, değiştirmeyin, yeniden satmayın veya tersine mühendislik uygulamayın; uygulamayı kötüye kullanmayın ve Sabah Premium'u atlatmaya çalışmayın. Uygulamanın tasarımı, metinleri, simgeleri ve kodu bize veya lisans verenlerimize aittir. Kur'an metninin kendisi kimsenin mülkü değildir.</p>
+<p>Sabah'ı kişisel ve ticari olmayan amaçlarla kullanabilirsiniz. Lütfen uygulamayı kopyalamayın, değiştirmeyin, yeniden satmayın, uygulamaya tersine mühendislik yapmayın; uygulamayı kötüye kullanmayın ve Sabah Premium'u atlatmaya çalışmayın. Uygulamanın tasarımı, metinleri, simgeleri ve kodu bize veya lisans verenlerimize aittir. Kur'an metninin kendisi kimsenin mülkü değildir.</p>
 
 <h2>Garanti verilmemesi</h2>
 <p>Sabah "olduğu gibi" ve "mevcut olduğu şekliyle" sunulur. Doğru ve çalışır durumda tutmak için çalışırız, ancak her zaman hatasız, kesintisiz veya konumunuz ya da mezhebiniz için tam olarak doğru olacağını taahhüt etmeyiz. Yasaların izin verdiği ölçüde, bu koşullarda belirtilmeyen tüm garantileri reddederiz.</p>
@@ -154,7 +154,7 @@ footer a { margin-inline-end: 16px; }
   <li>تُحسب مواقيت الصلاة على هاتفك بناءً على مدينتك وطريقة الحساب التي تختارها، أو تؤخذ من الجداول التي تنشرها ديانت. وقد تعطي الطرق المختلفة والجهات المحلية مواقيت مختلفة، لذا يُرجى الرجوع إلى مسجدك المحلي أو الجهة الدينية المختصة حين تكون دقة الوقت مهمة.</li>
   <li>يعتمد اتجاه القبلة على بوصلة هاتفك، وقد تتأثر بالمغناطيس والأجسام المعدنية والمعايرة، فاعتبره دليلًا إرشاديًا.</li>
   <li>تُعرض الآيات القرآنية من مصادر موثوقة، والترجمات تفسير للمعنى وليست القرآن نفسه. وإن لاحظت خطأً، فيُرجى إبلاغنا على العنوان أدناه.</li>
-  <li>تعتمد سلسلتك وتقويم الصلاة وعدد القضاء على ما تعلّمه في التطبيق فقط، فهي وسيلة مساعدة شخصية وليست حكمًا شرعيًا.</li>
+  <li>تعتمد سلسلتك وتقويم الصلاة وعدّاد القضاء على ما تعلّمه في التطبيق فقط، فهي وسيلة مساعدة شخصية وليست حكمًا شرعيًا.</li>
   <li>التذكيرات إشعارات محلية، تعتمد على إعدادات هاتفك ووضع «عدم الإزعاج» وتوفير البطارية والقيود التي تضعها الشركة المصنّعة، وقد تتأخر أو لا تظهر.</li>
 </ul>
 
@@ -190,11 +190,111 @@ footer a { margin-inline-end: 16px; }
       <a href="privacy_policy.html" data-page="privacy_policy.html">سياسة الخصوصية</a>
     </footer>
   </article>
+  <article lang="bs" dir="ltr" hidden>
+    <h1>Uslovi korištenja</h1>
+<p class="updated">Stupa na snagu 15. decembra 2026.</p>
+
+<p>Ovi uslovi važe kada preuzmete ili koristite Sabah, aplikaciju za Android za vaktove, smjer Kible i dnevne kur'anske ajete. Korištenjem aplikacije Sabah prihvatate ove uslove i <a href="privacy_policy.html" data-page="privacy_policy.html">Politiku privatnosti</a>. Ako se ne slažete, molimo vas da ne koristite aplikaciju.</p>
+
+<h2>Google Play</h2>
+<p>Sabah i Sabah Premium dobijate putem Google Playa, pa se na vaše preuzimanje i kupovine primjenjuju i <a href="https://play.google.com/about/play-terms/">Uslovi korištenja usluge Google Play</a>. Ovi uslovi odnose se na samu aplikaciju.</p>
+
+<h2>Vaktovi, Kibla i ajeti</h2>
+<ul>
+  <li>Vaktovi se izračunavaju na vašem telefonu na osnovu vašeg grada i metode izračuna koju izaberete ili se preuzimaju iz vaktija koje objavljuje Diyanet. Različite metode i lokalne vjerske ustanove mogu davati različita vremena. Kada je tačno vrijeme važno, provjerite ga u lokalnoj džamiji ili kod nadležne vjerske ustanove.</li>
+  <li>Smjer Kible koristi kompas vašeg telefona, na koji mogu uticati magneti, metalni predmeti i kalibracija. Neka vam služi samo kao orijentir.</li>
+  <li>Kur'anski ajeti prikazuju se iz priznatih izvora, a prijevodi su tumačenje značenja, a ne sam Kur'an. Ako primijetite grešku, javite nam na adresu u nastavku.</li>
+  <li>Vaš niz, kalendar namaza i broj propuštenih namaza zasnivaju se samo na onome što označite u aplikaciji. Oni su lična pomoć, a ne vjerski propis.</li>
+  <li>Podsjetnici su lokalna obavještenja. Zavise od postavki vašeg telefona, načina rada Ne ometaj, štednje baterije i ograničenja koja postavlja proizvođač, pa mogu kasniti ili se ne prikazati.</li>
+</ul>
+
+<h2>Sabah Premium</h2>
+<ul>
+  <li>Sabah Premium nije obavezan. Nudi se kao godišnja pretplata koja se automatski obnavlja, a može se ponuditi i kao jednokratna doživotna kupovina. Cijena svakog plana prikazuje se u aplikaciji prije kupovine.</li>
+  <li>Iznos se naplaćuje s vašeg Google Play računa kada potvrdite kupovinu.</li>
+  <li>Godišnja pretplata automatski se obnavlja na kraju svakog perioda, osim ako je prije toga ne otkažete. Naplaćuje vam se ista cijena, osim ako vas je Google Play obavijestio o promjeni.</li>
+  <li>Ako se nudi besplatni probni period, tokom njega vam se ništa ne naplaćuje. Ako ne otkažete prije njegovog isteka, pretplata počinje i naplaćuje se kada probni period istekne.</li>
+  <li>Doživotni Premium je jednokratno plaćanje koje se ne obnavlja. Otključava Premium za Google račun kojim je kupljen, sve dok je Sabah dostupan na Google Playu.</li>
+  <li>Pretplatom možete upravljati ili je otkazati u Play trgovini, u odjeljku Plaćanja i pretplate. Otkazivanje zaustavlja sljedeće obnavljanje, a Premium zadržavate do kraja perioda koji ste platili.</li>
+  <li>Povrat novca obavlja Google Play prema svojim pravilima o povratu. Možete ga zatražiti iz historije narudžbi na Google Playu ili nam pisati.</li>
+</ul>
+
+<h2>Korištenje aplikacije Sabah</h2>
+<p>Sabah možete koristiti za vlastite, lične i nekomercijalne potrebe. Molimo vas da aplikaciju ne kopirate, ne mijenjate, ne preprodajete i ne podvrgavate obrnutom inženjeringu, da je ne zloupotrebljavate i da ne pokušavate zaobići Sabah Premium. Dizajn, tekst, ikone i kod aplikacije pripadaju nama ili našim davaocima licence. Sam tekst Kur'ana ne pripada nikome.</p>
+
+<h2>Bez garancije</h2>
+<p>Sabah se pruža „takav kakav jeste” i „kako je dostupan”. Trudimo se da bude tačan i da radi, ali ne obećavamo da će uvijek biti bez grešaka i prekida ili potpuno tačan za vašu lokaciju ili mezheb. U mjeri u kojoj to zakon dozvoljava, odričemo se svih garancija koje nisu navedene u ovim uslovima.</p>
+
+<h2>Ograničenje odgovornosti</h2>
+<p>U mjeri u kojoj to zakon dozvoljava, ne odgovaramo za indirektne, slučajne ili posljedične gubitke koji nastanu korištenjem aplikacije Sabah, uključujući propuštene ili u pogrešno vrijeme klanjane namaze i propuštene ili neblagovremene podsjetnike. Naša ukupna odgovornost za bilo koji zahtjev ograničena je na iznos koji ste platili za Sabah u 12 mjeseci prije zahtjeva. Ništa u ovim uslovima ne ograničava prava koja imate prema propisima o zaštiti potrošača i koja se ne mogu isključiti.</p>
+
+<h2>Izmjene</h2>
+<p>Možemo ažurirati aplikaciju i ove uslove. Ako se uslovi promijene, nova verzija bit će objavljena na ovoj adresi s novim datumom stupanja na snagu. Ako nakon toga nastavite koristiti Sabah, to znači da prihvatate ažurirane uslove.</p>
+
+<h2>Kontakt</h2>
+<p>Pitanja o ovim uslovima: <a href="mailto:sabah.app.info@gmail.com">sabah.app.info@gmail.com</a></p>
+
+<p class="note">Ovaj tekst je prijevod engleske verzije. U slučaju razlike među njima mjerodavna je engleska verzija.</p>
+    <footer>
+      <a href="terms_of_use.html" data-page="terms_of_use.html">Uslovi korištenja</a>
+      <a href="privacy_policy.html" data-page="privacy_policy.html">Politika privatnosti</a>
+    </footer>
+  </article>
+  <article lang="id" dir="ltr" hidden>
+    <h1>Ketentuan Penggunaan</h1>
+<p class="updated">Berlaku mulai 15 Desember 2026</p>
+
+<p>Ketentuan ini berlaku saat Anda mengunduh atau menggunakan Sabah, aplikasi Android untuk jadwal salat, arah Kiblat, dan ayat Al-Qur'an harian. Dengan menggunakan Sabah, Anda menyetujui ketentuan ini dan <a href="privacy_policy.html" data-page="privacy_policy.html">Kebijakan Privasi</a>. Jika tidak setuju, mohon jangan gunakan aplikasi ini.</p>
+
+<h2>Google Play</h2>
+<p>Anda mendapatkan Sabah dan Sabah Premium melalui Google Play, sehingga <a href="https://play.google.com/about/play-terms/">Persyaratan Layanan Google Play</a> juga berlaku untuk unduhan dan pembelian Anda. Ketentuan ini mengatur aplikasinya sendiri.</p>
+
+<h2>Waktu salat, Kiblat, dan ayat</h2>
+<ul>
+  <li>Waktu salat dihitung di ponsel Anda berdasarkan kota Anda dan metode perhitungan yang Anda pilih, atau diambil dari jadwal yang diterbitkan Diyanet. Metode dan otoritas setempat yang berbeda dapat memberikan waktu yang berbeda. Mohon tanyakan kepada masjid atau otoritas agama setempat jika Anda memerlukan waktu yang tepat.</li>
+  <li>Arah Kiblat menggunakan kompas ponsel Anda, yang dapat dipengaruhi oleh magnet, benda logam, dan kalibrasi. Gunakan hanya sebagai panduan.</li>
+  <li>Ayat Al-Qur'an ditampilkan dari sumber yang tepercaya, dan terjemahan adalah penafsiran maknanya, bukan Al-Qur'an itu sendiri. Jika Anda menemukan kesalahan, mohon beri tahu kami melalui alamat di bawah ini.</li>
+  <li>Rangkaian, kalender salat, dan jumlah qada Anda hanya didasarkan pada apa yang Anda tandai di aplikasi. Semuanya adalah alat bantu pribadi, bukan ketetapan hukum agama.</li>
+  <li>Pengingat adalah notifikasi lokal. Pengingat bergantung pada setelan ponsel Anda, mode Jangan Ganggu, penghemat baterai, dan pembatasan dari produsen ponsel, sehingga dapat terlambat atau tidak ditampilkan.</li>
+</ul>
+
+<h2>Sabah Premium</h2>
+<ul>
+  <li>Sabah Premium bersifat opsional. Premium ditawarkan sebagai langganan tahunan yang diperpanjang otomatis, dan mungkin juga ditawarkan sebagai pembelian seumur hidup dengan sekali bayar. Harga setiap paket ditampilkan di aplikasi sebelum Anda membeli.</li>
+  <li>Pembayaran ditagihkan ke akun Google Play Anda saat Anda mengonfirmasi pembelian.</li>
+  <li>Langganan tahunan diperpanjang otomatis di akhir setiap periode, kecuali jika Anda membatalkannya sebelum itu. Anda ditagih dengan harga yang sama, kecuali jika Google Play telah memberi tahu Anda tentang perubahan.</li>
+  <li>Jika uji coba gratis ditawarkan, Anda tidak ditagih selama masa uji coba. Kecuali jika Anda membatalkan sebelum masa itu berakhir, langganan dimulai dan ditagih saat uji coba berakhir.</li>
+  <li>Premium seumur hidup adalah satu kali pembayaran yang tidak diperpanjang. Pembelian ini membuka Premium untuk akun Google yang membelinya, selama Sabah tersedia di Google Play.</li>
+  <li>Anda dapat mengelola atau membatalkan langganan di Play Store, di bagian Pembayaran &amp; langganan. Pembatalan menghentikan perpanjangan berikutnya; Anda tetap memiliki Premium hingga akhir periode yang telah Anda bayar.</li>
+  <li>Pengembalian dana ditangani oleh Google Play sesuai kebijakan pengembalian dananya. Anda dapat memintanya dari histori pesanan Google Play Anda, atau menulis kepada kami.</li>
+</ul>
+
+<h2>Menggunakan Sabah</h2>
+<p>Anda boleh menggunakan Sabah untuk keperluan pribadi dan nonkomersial. Mohon jangan menyalin, mengubah, menjual kembali, atau merekayasa balik aplikasi ini, menyalahgunakannya, atau mencoba mengakali Sabah Premium. Desain, teks, ikon, dan kode aplikasi adalah milik kami atau pemberi lisensi kami. Teks Al-Qur'an itu sendiri bukan milik siapa pun.</p>
+
+<h2>Tanpa jaminan</h2>
+<p>Sabah disediakan “sebagaimana adanya” dan “sebagaimana tersedia”. Kami berupaya menjaganya tetap akurat dan berfungsi, tetapi kami tidak menjanjikan bahwa Sabah akan selalu bebas dari kesalahan, tanpa gangguan, atau tepat sepenuhnya untuk lokasi atau mazhab Anda. Sejauh diizinkan oleh hukum, kami menolak semua jaminan yang tidak disebutkan dalam ketentuan ini.</p>
+
+<h2>Batasan tanggung jawab</h2>
+<p>Sejauh diizinkan oleh hukum, kami tidak bertanggung jawab atas kerugian tidak langsung, insidental, atau konsekuensial yang timbul dari penggunaan Sabah, termasuk salat atau pengingat yang terlewat atau tidak tepat waktu. Total tanggung jawab kami atas klaim apa pun terbatas pada jumlah yang Anda bayarkan untuk Sabah dalam 12 bulan sebelum klaim. Tidak ada satu pun dalam ketentuan ini yang membatasi hak Anda menurut hukum perlindungan konsumen yang tidak dapat dikecualikan.</p>
+
+<h2>Perubahan</h2>
+<p>Kami dapat memperbarui aplikasi dan ketentuan ini. Jika ketentuan berubah, versi barunya akan dimuat di alamat ini dengan tanggal berlaku yang baru. Jika Anda terus menggunakan Sabah setelah itu, berarti Anda menerima ketentuan yang diperbarui.</p>
+
+<h2>Kontak</h2>
+<p>Pertanyaan tentang ketentuan ini: <a href="mailto:sabah.app.info@gmail.com">sabah.app.info@gmail.com</a></p>
+
+<p class="note">Teks ini adalah terjemahan dari versi bahasa Inggris. Jika ada perbedaan di antara keduanya, versi bahasa Inggris yang berlaku.</p>
+    <footer>
+      <a href="terms_of_use.html" data-page="terms_of_use.html">Ketentuan Penggunaan</a>
+      <a href="privacy_policy.html" data-page="privacy_policy.html">Kebijakan Privasi</a>
+    </footer>
+  </article>
 </main>
-<script type="application/json" id="titles">{"en": "Terms of Use · Sabah for Android", "tr": "Kullanım Koşulları · Android için Sabah", "ar": "شروط الاستخدام · Sabah لنظام Android"}</script>
+<script type="application/json" id="titles">{"en": "Terms of Use · Sabah for Android", "tr": "Kullanım Koşulları · Android için Sabah", "ar": "شروط الاستخدام · Sabah لنظام Android", "bs": "Uslovi korištenja · Sabah za Android", "id": "Ketentuan Penggunaan · Sabah untuk Android"}</script>
 <script>
 (function () {
-  var supported = ["en", "tr", "ar"];
+  var supported = ["en", "tr", "ar", "bs", "id"];
   var arts = document.querySelectorAll("article[lang]");
   var buttons = document.querySelectorAll(".langs button");
   var titles = JSON.parse(document.getElementById("titles").textContent);
@@ -216,6 +316,7 @@ footer a { margin-inline-end: 16px; }
     var langs = navigator.languages || [navigator.language || ""];
     for (var i = 0; i < langs.length; i++) {
       var l = (langs[i] || "").slice(0, 2).toLowerCase();
+      if (l === "in") l = "id";  // Indonesian on older phones
       if (supported.indexOf(l) >= 0) return l;
     }
     return "en";
